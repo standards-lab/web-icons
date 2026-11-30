@@ -21,6 +21,7 @@ All notable changes to `@standards-lab/web-icons` are documented here. The forma
   "Failed to fetch dynamically imported module". The browser tier now needs `unshare`, `ip`, and
   unprivileged user namespaces, and CI and the release's check allow them before running the
   check.
+- The repository takes web-tooling 0.2.1, which adds macOS support to `launch()`, unisolated there.
 
 ## [0.1.0] - 2026-11-20
 
