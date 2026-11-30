@@ -27,7 +27,7 @@
     "@iconify/types": "2.0.0",
     "@iconify/utils": "3.1.7",
     "@standards-lab/web-foundation": "github:standards-lab/web-foundation#v0.4.0",
-    "@standards-lab/web-tooling": "github:standards-lab/web-tooling#v0.2.0",
+    "@standards-lab/web-tooling": "github:standards-lab/web-tooling#v0.2.1",
     "@types/node": "26.6.11",
     "eslint": "10.16.0",
     "eslint-import-resolver-typescript": "4.4.5",
