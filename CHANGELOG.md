@@ -11,6 +11,11 @@ All notable changes to `@standards-lab/web-icons` are documented here. The forma
 - The repository's tooling takes marathon 0.25.0, chrome-headless-shell 158.0.8127.88,
   `@types/node` 26.6.11, eslint 10.16.0, eslint-plugin-boundaries 7.4.5, vite 8.4.0, and
   jdx/mise-action v5.4.0.
+- The repository's tasks take the agent-separation layout: `check` is a file task in `mise-tasks/`
+  that runs the step scripts in `scripts/check/` in order, stopping at the first failure; the
+  `lint`, `types`, `test`, and `preflight` tasks are gone, and under `MISE_ENV=agent`, which the
+  Claude settings set, `mise.agent.toml` adds a `check:<step>` task for each step. `.gitignore`
+  lists `.agent/state/` in place of `.claude/briefs/`, and the tools check `.agent/`.
 
 ## [0.1.0] - 2026-11-20
 

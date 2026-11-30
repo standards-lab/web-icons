@@ -60,7 +60,7 @@ const declarationFilesAsTypeImportsOnly = {
 };
 
 export default defineConfig([
-  { ignores: ["dist/"] },
+  { ignores: ["dist/", ".agent/state/"] },
   { files: code, extends: [js.configs.recommended, tseslint.configs.recommended] },
   { files: code, languageOptions: { globals: globals.browser } },
   { files: code, rules: { "no-restricted-syntax": ["error", ...cssImports] } },
