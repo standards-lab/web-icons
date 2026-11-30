@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+#MISE description="Run the check's browse type-check, tsc over the browse page's modules under the DOM's lib"
+# Runs scripts/check/types-browse.sh, one step of the check.
+set -euo pipefail
+exec scripts/check/types-browse.sh "$@"

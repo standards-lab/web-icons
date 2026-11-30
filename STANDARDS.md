@@ -18,6 +18,9 @@ The architecture pages that apply, in the architecture repository:
   components, and import nothing above them; only the dev-only browse page loads the
   foundation.
 - `architecture/principles/comments.md`: the five kinds of comment.
+- `architecture/principles/agent-separation.md`: the agent area in `.agent/`, the task layout in
+  `mise-tasks/` and `.agent/mise-tasks/`, the agent profile in `mise.agent.toml`, and
+  `MISE_ENV=agent` in the Claude settings' `env`.
 - `architecture/principles/validation-first.md`: the generator checks a set's licence, prefix, and
   icon names before it writes a module, and the fill checks every marker before a page is served.
 
@@ -72,4 +75,7 @@ The architecture pages that apply, in the architecture repository:
   set, so a refusal is proven on a set built to break it.
 - The browser tier tests `dist/`, and no server transforms what it serves beyond the catalog it
   makes.
-- A mise task runs one script or one command, and `check` is a depends list.
+- A one-line task stays inline in `mise.toml`, a multi-line one is a file task in `mise-tasks/`,
+  and the check's steps are scripts in `scripts/check/`, which `mise-tasks/check` runs in order
+  and each agent task in `.agent/mise-tasks/check/` wraps
+  (`architecture/principles/agent-separation.md`).

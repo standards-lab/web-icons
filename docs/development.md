@@ -4,7 +4,7 @@ Tasks run through [mise](https://mise.jdx.dev):
 
 ```
 mise run install      # the pinned tools, and node_modules with the foundation and the tooling at their tags; reads the network
-mise run check        # lint, lint-context, lint-references, types, the build, and the unit and browser tiers; reads no network
+mise run check        # the linters, lint-context and lint-references, the type-checks, the build, and the unit and browser tiers; reads no network
 mise run build        # generate sets.json's sets into a fresh dist/, and build the plugin beside them
 mise run browse       # serve the browse page on a loopback port and print its URL; Ctrl-C stops it
 mise run screenshots  # capture the browse page wide and narrow, light and dark, inline in kitty
@@ -47,5 +47,6 @@ plugin through two fixture Vite projects as a dev server and as a build, the rel
 manifest, and a pack of the build installed into a scratch consumer. The browser tier checks the
 browse page in the pinned chrome-headless-shell, in every built-in profile, light and dark, at
 1280 and 390 px. The check lints with ESLint, Prettier, shellcheck, actionlint, and marathon's
-lint-context and lint-references. CI runs `mise run install` and the check on each pull request to
-main and each push to it.
+lint-context and lint-references. It runs the step scripts in `scripts/check/` in turn and stops at
+the first that fails; an agent (`MISE_ENV=agent`) also has a `check:<step>` task for each. CI runs
+`mise run install` and the check on each pull request to main and each push to it.
