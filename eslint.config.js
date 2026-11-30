@@ -82,7 +82,7 @@ export default defineConfig([
     },
   },
   {
-    files: ["test/**/*.js", "test/**/*.ts", "scripts/**"],
+    files: ["test/**/*.js", "test/**/*.ts", "scripts/**", ".agent/**"],
     languageOptions: { globals: globals.node },
   },
   {

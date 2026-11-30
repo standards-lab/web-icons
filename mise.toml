@@ -31,7 +31,7 @@ run = ["scripts/preflight.sh", "node scripts/build.ts", "tsc -p ."]
 [tasks.browse]
 description = "Serve the browse page over dist/ on a free loopback port, as the browser tier serves it, and print its URL; stop with Ctrl-C"
 depends = ["build"]
-run = ["scripts/preflight.sh", "node scripts/browse.ts"]
+run = "node scripts/browse.ts"
 
 [tasks.screenshots]
 description = "Capture the browse page whole, wide and narrow, light and dark, inline in kitty: at the defaults, or --palette/--space/--type <name>, or --all for every profile; --scheme light|dark narrows it; --output terminal|directory|browser and --dir <path> choose where they go; --keep leaves the captures"
