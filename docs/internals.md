@@ -12,11 +12,11 @@ their `See docs/internals.md` lines point at.
   are taken from the download by hand at each bump. mise caches downloads by checksum: a version
   bumped without its own sha256 installs the old build, which is why `scripts/preflight.sh browser`
   holds the installed binary to the pinned version.
-- `mise-tasks/check` runs the step scripts in `scripts/check/` in turn: the linters, the source
-  and browse type-checks, the build, then the steps that read `dist/`, and stops at the first that
+- `mise-tasks/check` runs the step scripts in `scripts/check/` in turn (the linters, the source
+  and browse type-checks, the build, then the steps that read `dist/`) and stops at the first that
   fails. Under `MISE_ENV=agent`, which the Claude settings set, `mise.agent.toml` adds a
   `check:<step>` task in `.agent/mise-tasks/check/` for each step script, so an agent runs one
-  step alone; one that reads `dist/` depends on `build`.
+  step alone; a step that reads `dist/` depends on `build`.
 - The build runs the generator as TypeScript under Node's type stripping, on the installed
   `@iconify-json` sets; tsc then emits the plugin beside the sets. The browse page imports the
   built modules, so the browser tier runs on `dist/`, and the suite's type check reads the
