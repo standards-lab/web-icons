@@ -16,6 +16,11 @@ All notable changes to `@standards-lab/web-icons` are documented here. The forma
   `lint`, `types`, `test`, and `preflight` tasks are gone, and under `MISE_ENV=agent`, which the
   Claude settings set, `mise.agent.toml` adds a `check:<step>` task for each step. `.gitignore`
   lists `.agent/state/` in place of `.claude/briefs/`, and the tools check `.agent/`.
+- The repository takes web-tooling 0.2.0, whose browser runs in a network namespace of its own, so
+  a link or address change on the machine no longer aborts the browser tier's requests with
+  "Failed to fetch dynamically imported module". The browser tier now needs `unshare`, `ip`, and
+  unprivileged user namespaces, and CI and the release's check allow them before running the
+  check.
 
 ## [0.1.0] - 2026-11-20
 
