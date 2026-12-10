@@ -308,6 +308,7 @@ describe("the browse page", { timeout: 300_000 }, () => {
       scheme: "dark",
       space: "regular",
       type: "mono",
+      codeLines: "wrap",
     });
     await page.goto(`${server.origin}${PAGE}`);
     assert.deepEqual(await rooted(page), {

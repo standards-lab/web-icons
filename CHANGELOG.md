@@ -22,6 +22,14 @@ All notable changes to `@standards-lab/web-icons` are documented here. The forma
   unprivileged user namespaces, and CI and the release's check allow them before running the
   check.
 - The repository takes web-tooling 0.2.1, which adds macOS support to `launch()`, unisolated there.
+- The repository's tooling takes marathon 0.27.0, Node 26.15.0, pnpm 12.28.0, ShellCheck 0.12.0,
+  chrome-headless-shell 159.0.8154.59, `@iconify/utils` 3.1.8, `@types/node` 26.6.12,
+  eslint-import-resolver-typescript 4.4.6, eslint-plugin-import-x 4.19.1, globals 17.15.0,
+  Prettier 3.10.2, typescript-eslint 8.75.0, Vite 8.4.2, and jdx/mise-action v5.6.0. The built
+  modules are unchanged.
+- The browse page takes web-foundation 0.6.0, whose stored choice carries the code-lines
+  preference; the page offers no code-lines control, so a change it saves stores the default,
+  `wrap`.
 
 ## [0.1.0] - 2026-11-20
 
