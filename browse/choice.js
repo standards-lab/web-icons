@@ -13,9 +13,9 @@ const form = /** @type {HTMLFormElement} */ (document.querySelector("form[data-c
 const selects = [...form.querySelectorAll("select")];
 
 /** @param {HTMLSelectElement} select
- * @returns {import("@standards-lab/web-foundation/preferences.js").Key} */
+ * @returns {import("@standards-lab/web-foundation/registry.js").Facet | "scheme"} */
 const keyOf = (select) =>
-  /** @type {import("@standards-lab/web-foundation/preferences.js").Key} */ (select.name);
+  /** @type {import("@standards-lab/web-foundation/registry.js").Facet | "scheme"} */ (select.name);
 
 for (const select of selects) {
   const key = keyOf(select);
