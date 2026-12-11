@@ -27,8 +27,9 @@ All notable changes to `@standards-lab/web-icons` are documented here. The forma
   eslint-import-resolver-typescript 4.4.6, eslint-plugin-import-x 4.20.0, globals 17.15.0,
   Prettier 3.10.2, typescript-eslint 8.75.0, Vite 8.4.2, and jdx/mise-action v5.6.0. The built
   modules are unchanged.
-- The lock takes cross-spawn 7.1.2 and minimatch 11.0.12, past their published advisories. Both are
-  indirect, through ESLint's tooling, and reach no consumer.
+- `pnpm-lock.yaml` takes cross-spawn 7.1.2 and minimatch 11.0.12, which clear the advisories
+  published against 7.0.6 and 11.0.9. Only ESLint's tooling depends on either package, so neither
+  reaches a consumer.
 - The browse page takes web-foundation 0.6.0, whose stored choice carries the code-lines
   preference; the page offers no code-lines control, so a change it saves stores the default,
   `wrap`.
